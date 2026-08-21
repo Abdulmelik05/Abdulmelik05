@@ -1,16 +1,16 @@
-## Hi there 👋
+# Abdulmelik Sahmanovic
 
-<!--
-**Abdulmelik05/Abdulmelik05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! I'm Abdulmelik Sahmanovic, a Software Engineering student at Southern New Hampshire University.
 
-Here are some ideas to get you started:
+I'm currently pursuing my bachelor's degree in Software Engineering and building my skills through coursework, software development projects, and hands-on programming experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🎓 Software Engineering student at Southern New Hampshire University
+- 💻 Interested in software development and software engineering
+- 📚 Currently expanding my knowledge of programming, software design, testing, and security
+- 🚀 Building projects and strengthening my development portfolio
+
+## Projects
+
+I'm currently working on expanding my public portfolio. Selected software engineering projects will be added here as I continue my studies and development experience.
